@@ -22,3 +22,9 @@ Thumbs.db
 
 # Test coverage
 coverage/
+
+
+# AI coding assistant configuration
+.agents/
+.claude/
+.windsurf/
